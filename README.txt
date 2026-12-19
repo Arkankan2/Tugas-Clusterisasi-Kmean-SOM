@@ -1,5 +1,10 @@
 PROYEK STUDI KASUS CLUSTERING: PERBANDINGAN K-MEANS DAN SELF-ORGANIZING MAP (SOM)
 ====================================================================================
+DISUSUN OLEH:
+Muhammad Arkan Naim (241011123)
+NauraTsabita (241011058)
+Asriyani Nurdin (241011073)
+Syahrul Ramadhan (241011125)
 
 1. Deskripsi Singkat Proyek
 ---------------------------
